@@ -1,0 +1,10 @@
+# Angular
+frontend/.angular/
+node_modules/
+dist/
+.cache/
+
+# Général
+.env
+.DS_Store
+
