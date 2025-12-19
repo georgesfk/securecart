@@ -1,0 +1,16 @@
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/repository/ProductRepository.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/controller/AuthController.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/entity/Product.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/repository/UserRepository.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/util/PasswordUtil.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/config/DataInitializer.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/config/SecurityConfig.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/util/JwtUtil.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/service/UserDetailsServiceImpl.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/entity/User.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/controller/UserController.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/repository/CartRepository.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/config/JwtAuthenticationFilter.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/entity/Cart.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/controller/ProductController.java
+/Users/user/Desktop/securecart/backend/backend/src/main/java/com/securecart/App.java

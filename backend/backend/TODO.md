@@ -1,0 +1,34 @@
+- [x] Create User entity
+- [x] Create Product entity
+- [x] Create Cart entity
+- [x] Create UserRepository
+- [x] Create ProductRepository
+- [x] Create CartRepository
+- [x] Create UserController
+- [x] Create ProductController
+- [x] Create CartController
+- [x] Update App.java to Spring Boot main class
+- [ ] Test the application
+=======
+- [x] Update pom.xml with Spring Boot dependencies (web, security, data-jpa, h2)
+- [x] Create User entity
+- [x] Create Product entity
+- [x] Create Cart entity
+- [x] Create UserRepository
+- [x] Create ProductRepository
+- [x] Create CartRepository
+- [x] Create UserController
+- [x] Create ProductController
+- [x] Create CartController
+- [x] Update App.java to Spring Boot main class
+- [x] Fix persistence imports (jakarta to javax)
+- [x] Add JWT dependencies
+- [x] Add password and role to User entity
+- [x] Create PasswordUtil with MD5 hashing (vulnerable)
+- [x] Create JwtUtil with weak secret (vulnerable)
+- [x] Create AuthController with login/refresh/logout (vulnerable: no token blacklisting, same token for refresh)
+- [ ] Introduce SQL Injection in ProductController
+- [ ] Introduce Broken Access Control in admin endpoints
+- [ ] Introduce CSRF in CartController
+- [ ] Add data initialization (users/products)
+- [ ] Test the application
